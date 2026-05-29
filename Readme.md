@@ -32,6 +32,7 @@ K04_11_IF3211_KDS26/
 |-- ORS_Mol_Molaritas_LarBiologis.ipynb    # Notebook utama (kode program)
 |-- K04_11_KDS26.pdf                        # Laporan ilmiah
 |-- README.md                               # Dokumentasi repositori ini
+|-- Kode_K04_11_KDS26.ipynb                 # Kode
 |-- requirements.txt                        # Daftar dependensi Python
 ```
 
